@@ -173,6 +173,15 @@ Window hint ![#E8713A](https://placehold.co/12x12/e8713a/e8713a.png) `#E8713A`. 
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Ember.zip](https://github.com/atraxsrc/cosmic-ember-theme/releases/latest/download/Ember.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Ember to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 This is a **Dark** theme, so it goes in COSMIC's Dark slot:
 
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/Ember.ron`
